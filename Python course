@@ -1,0 +1,64 @@
+n = int(input())
+n1 = n
+n2 = n
+n3 = n2
+n4 = n3
+n5 = n4
+tri = 0
+poslednaya = 0
+chet = 0
+summa = 0
+proizv = 1
+chislo = 0
+
+while n > 0:
+    last_digit = n % 10
+    if last_digit == 3:
+        tri = tri + 1
+    n = n // 10
+print(tri)
+
+
+last_digit = n1 % 10
+while n1 > 0:
+    if n1 % 10 == last_digit:
+        poslednaya += 1
+    n1 //= 10
+print(poslednaya)
+
+while n2 > 0:
+    last_digit = n2 % 10
+    if last_digit % 2 == 0:
+        chet += 1
+    n2 //= 10
+print(chet)
+
+while n3 > 0:
+    last_digit = n3 % 10
+    if last_digit > 5:
+        summa += last_digit
+    n3 //= 10
+print(summa)
+
+while n4 > 0:
+    last_digit = n4 % 10
+    if last_digit > 7:
+        proizv *= last_digit
+    n4 //= 10
+if proizv > 10:
+    print(proizv)
+elif proizv == 8:
+    print(8)
+elif proizv == 9:
+    print(9)
+else:
+    print(1)
+
+while n5 > 0:
+    last_digit = n5 % 10
+    if last_digit == 0:
+        chislo += 1
+    if last_digit == 5:
+        chislo += 1
+    n5 //= 10
+print(chislo)
